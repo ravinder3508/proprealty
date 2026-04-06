@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.local
+*.log
+Dockerfile.local
+docker-compose.override.yml
+.npm-cache/
+.DS_Store
+*.tar
+src/components/LocationInput(1).jsx
+src/pages/Dashboard(1).jsx
